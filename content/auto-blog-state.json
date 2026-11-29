@@ -4,7 +4,8 @@
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
-    "Flutter Firebase Authentication step by step: email and Google sign-in"
+    "Flutter Firebase Authentication step by step: email and Google sign-in",
+    "Building an offline-first Flutter app with local storage and sync"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -14,6 +15,7 @@
     "tool:calorie-calculator",
     "hn:50651117",
     "topic:Flutter Firebase Authentication step by step: email and Google sign-in",
-    "hn:50676390"
+    "hn:50676390",
+    "topic:Building an offline-first Flutter app with local storage and sync"
   ]
 }
