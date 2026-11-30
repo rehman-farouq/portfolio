@@ -1,6 +1,7 @@
 {
   "usedTools": [
-    "calorie-calculator"
+    "calorie-calculator",
+    "unit-converter-pro"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -17,6 +18,7 @@
     "topic:Flutter Firebase Authentication step by step: email and Google sign-in",
     "hn:50676390",
     "topic:Building an offline-first Flutter app with local storage and sync",
-    "hn:50682659"
+    "hn:50682659",
+    "tool:unit-converter-pro"
   ]
 }
