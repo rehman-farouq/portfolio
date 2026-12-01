@@ -1,7 +1,8 @@
 {
   "usedTools": [
     "calorie-calculator",
-    "unit-converter-pro"
+    "unit-converter-pro",
+    "roman-numeral"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -20,6 +21,7 @@
     "topic:Building an offline-first Flutter app with local storage and sync",
     "hn:50682659",
     "tool:unit-converter-pro",
-    "hn:50698903"
+    "hn:50698903",
+    "tool:roman-numeral"
   ]
 }
