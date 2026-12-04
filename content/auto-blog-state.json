@@ -27,6 +27,7 @@
     "tool:roman-numeral",
     "hn:50717029",
     "topic:Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
-    "tool:pregnancy-calculator"
+    "tool:pregnancy-calculator",
+    "gh:vercel/next.js@v16.5.0"
   ]
 }
