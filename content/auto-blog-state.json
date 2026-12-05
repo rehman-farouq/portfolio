@@ -9,7 +9,8 @@
     "How to structure a Flutter app with MVVM and Clean Architecture",
     "Flutter Firebase Authentication step by step: email and Google sign-in",
     "Building an offline-first Flutter app with local storage and sync",
-    "Provider vs Riverpod vs BLoC: which Flutter state management should you choose"
+    "Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
+    "Flutter performance checklist: practical ways to make your app faster"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -28,6 +29,7 @@
     "hn:50717029",
     "topic:Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
     "tool:pregnancy-calculator",
-    "gh:vercel/next.js@v16.5.0"
+    "gh:vercel/next.js@v16.5.0",
+    "topic:Flutter performance checklist: practical ways to make your app faster"
   ]
 }
