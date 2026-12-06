@@ -3,7 +3,8 @@
     "calorie-calculator",
     "unit-converter-pro",
     "roman-numeral",
-    "pregnancy-calculator"
+    "pregnancy-calculator",
+    "email-validator"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -31,6 +32,7 @@
     "tool:pregnancy-calculator",
     "gh:vercel/next.js@v16.5.0",
     "topic:Flutter performance checklist: practical ways to make your app faster",
-    "hn:50768834"
+    "hn:50768834",
+    "tool:email-validator"
   ]
 }
