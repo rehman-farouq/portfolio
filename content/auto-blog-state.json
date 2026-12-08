@@ -4,7 +4,8 @@
     "unit-converter-pro",
     "roman-numeral",
     "pregnancy-calculator",
-    "email-validator"
+    "email-validator",
+    "calorie-burner"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -34,6 +35,7 @@
     "topic:Flutter performance checklist: practical ways to make your app faster",
     "hn:50768834",
     "tool:email-validator",
-    "hn:50775641"
+    "hn:50775641",
+    "tool:calorie-burner"
   ]
 }
