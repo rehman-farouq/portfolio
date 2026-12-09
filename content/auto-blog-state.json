@@ -12,7 +12,8 @@
     "Flutter Firebase Authentication step by step: email and Google sign-in",
     "Building an offline-first Flutter app with local storage and sync",
     "Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
-    "Flutter performance checklist: practical ways to make your app faster"
+    "Flutter performance checklist: practical ways to make your app faster",
+    "Flutter REST API integration with Dio and proper error handling"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -36,6 +37,7 @@
     "hn:50768834",
     "tool:email-validator",
     "hn:50775641",
-    "tool:calorie-burner"
+    "tool:calorie-burner",
+    "topic:Flutter REST API integration with Dio and proper error handling"
   ]
 }
