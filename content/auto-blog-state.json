@@ -13,7 +13,8 @@
     "Building an offline-first Flutter app with local storage and sync",
     "Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
     "Flutter performance checklist: practical ways to make your app faster",
-    "Flutter REST API integration with Dio and proper error handling"
+    "Flutter REST API integration with Dio and proper error handling",
+    "Flutter form validation best practices"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -38,6 +39,7 @@
     "tool:email-validator",
     "hn:50775641",
     "tool:calorie-burner",
-    "topic:Flutter REST API integration with Dio and proper error handling"
+    "topic:Flutter REST API integration with Dio and proper error handling",
+    "topic:Flutter form validation best practices"
   ]
 }
