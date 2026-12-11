@@ -5,7 +5,8 @@
     "roman-numeral",
     "pregnancy-calculator",
     "email-validator",
-    "calorie-burner"
+    "calorie-burner",
+    "project-cost-estimator"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -41,6 +42,7 @@
     "tool:calorie-burner",
     "topic:Flutter REST API integration with Dio and proper error handling",
     "topic:Flutter form validation best practices",
-    "hn:50837118"
+    "hn:50837118",
+    "tool:project-cost-estimator"
   ]
 }
