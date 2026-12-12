@@ -15,7 +15,8 @@
     "Provider vs Riverpod vs BLoC: which Flutter state management should you choose",
     "Flutter performance checklist: practical ways to make your app faster",
     "Flutter REST API integration with Dio and proper error handling",
-    "Flutter form validation best practices"
+    "Flutter form validation best practices",
+    "How to publish a Flutter app to the Google Play Store: a release checklist"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -44,6 +45,7 @@
     "topic:Flutter form validation best practices",
     "hn:50837118",
     "tool:project-cost-estimator",
-    "hn:50848787"
+    "hn:50848787",
+    "topic:How to publish a Flutter app to the Google Play Store: a release checklist"
   ]
 }
