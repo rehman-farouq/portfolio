@@ -6,7 +6,8 @@
     "pregnancy-calculator",
     "email-validator",
     "calorie-burner",
-    "project-cost-estimator"
+    "project-cost-estimator",
+    "credit-card-validator"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -47,6 +48,7 @@
     "tool:project-cost-estimator",
     "hn:50848787",
     "topic:How to publish a Flutter app to the Google Play Store: a release checklist",
-    "hn:50870672"
+    "hn:50870672",
+    "tool:credit-card-validator"
   ]
 }
