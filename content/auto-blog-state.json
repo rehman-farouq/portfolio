@@ -7,7 +7,8 @@
     "email-validator",
     "calorie-burner",
     "project-cost-estimator",
-    "credit-card-validator"
+    "credit-card-validator",
+    "timezone-converter"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -53,6 +54,7 @@
     "tool:credit-card-validator",
     "hn:50839932",
     "topic:How to reduce Flutter app size",
-    "hn:50888574"
+    "hn:50888574",
+    "tool:timezone-converter"
   ]
 }
