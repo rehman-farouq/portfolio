@@ -8,7 +8,8 @@
     "calorie-burner",
     "project-cost-estimator",
     "credit-card-validator",
-    "timezone-converter"
+    "timezone-converter",
+    "password-strength"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -56,6 +57,7 @@
     "topic:How to reduce Flutter app size",
     "hn:50888574",
     "tool:timezone-converter",
-    "gh:vercel/next.js@v15.5.31"
+    "gh:vercel/next.js@v15.5.31",
+    "tool:password-strength"
   ]
 }
