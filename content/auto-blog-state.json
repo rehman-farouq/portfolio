@@ -20,7 +20,8 @@
     "Flutter REST API integration with Dio and proper error handling",
     "Flutter form validation best practices",
     "How to publish a Flutter app to the Google Play Store: a release checklist",
-    "How to reduce Flutter app size"
+    "How to reduce Flutter app size",
+    "Flutter push notifications with Firebase Cloud Messaging"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -61,6 +62,7 @@
     "tool:password-strength",
     "hn:50906571",
     "hn:50921547",
-    "hn:50938868"
+    "hn:50938868",
+    "topic:Flutter push notifications with Firebase Cloud Messaging"
   ]
 }
