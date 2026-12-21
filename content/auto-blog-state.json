@@ -22,7 +22,8 @@
     "Flutter form validation best practices",
     "How to publish a Flutter app to the Google Play Store: a release checklist",
     "How to reduce Flutter app size",
-    "Flutter push notifications with Firebase Cloud Messaging"
+    "Flutter push notifications with Firebase Cloud Messaging",
+    "Responsive layouts in Flutter for phones, tablets and web"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -67,6 +68,7 @@
     "topic:Flutter push notifications with Firebase Cloud Messaging",
     "hn:50953587",
     "tool:water-intake",
-    "hn:50966598"
+    "hn:50966598",
+    "topic:Responsive layouts in Flutter for phones, tablets and web"
   ]
 }
