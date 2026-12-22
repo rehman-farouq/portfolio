@@ -10,7 +10,8 @@
     "credit-card-validator",
     "timezone-converter",
     "password-strength",
-    "water-intake"
+    "water-intake",
+    "ascii-art"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -70,6 +71,7 @@
     "tool:water-intake",
     "hn:50966598",
     "topic:Responsive layouts in Flutter for phones, tablets and web",
-    "hn:50990681"
+    "hn:50990681",
+    "tool:ascii-art"
   ]
 }
