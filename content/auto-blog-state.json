@@ -24,7 +24,8 @@
     "How to publish a Flutter app to the Google Play Store: a release checklist",
     "How to reduce Flutter app size",
     "Flutter push notifications with Firebase Cloud Messaging",
-    "Responsive layouts in Flutter for phones, tablets and web"
+    "Responsive layouts in Flutter for phones, tablets and web",
+    "Flutter vs native Android development: when does each one win"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -72,6 +73,7 @@
     "hn:50966598",
     "topic:Responsive layouts in Flutter for phones, tablets and web",
     "hn:50990681",
-    "tool:ascii-art"
+    "tool:ascii-art",
+    "topic:Flutter vs native Android development: when does each one win"
   ]
 }
