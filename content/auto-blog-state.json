@@ -26,7 +26,8 @@
     "How to reduce Flutter app size",
     "Flutter push notifications with Firebase Cloud Messaging",
     "Responsive layouts in Flutter for phones, tablets and web",
-    "Flutter vs native Android development: when does each one win"
+    "Flutter vs native Android development: when does each one win",
+    "Common Flutter mistakes beginners make and how to avoid them"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -77,6 +78,7 @@
     "tool:ascii-art",
     "topic:Flutter vs native Android development: when does each one win",
     "tool:color-palette-pro",
-    "hn:51025260"
+    "hn:51025260",
+    "topic:Common Flutter mistakes beginners make and how to avoid them"
   ]
 }
