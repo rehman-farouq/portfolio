@@ -12,7 +12,8 @@
     "password-strength",
     "water-intake",
     "ascii-art",
-    "color-palette-pro"
+    "color-palette-pro",
+    "sleep-calculator"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -80,6 +81,7 @@
     "tool:color-palette-pro",
     "hn:51025260",
     "topic:Common Flutter mistakes beginners make and how to avoid them",
-    "hn:51027595"
+    "hn:51027595",
+    "tool:sleep-calculator"
   ]
 }
