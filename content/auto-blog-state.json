@@ -13,7 +13,8 @@
     "water-intake",
     "ascii-art",
     "color-palette-pro",
-    "sleep-calculator"
+    "sleep-calculator",
+    "tip-calculator"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -86,6 +87,7 @@
     "tool:sleep-calculator",
     "hn:51049398",
     "topic:Dependency injection in Flutter with get_it explained",
-    "hn:51052680"
+    "hn:51052680",
+    "tool:tip-calculator"
   ]
 }
