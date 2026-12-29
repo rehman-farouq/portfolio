@@ -30,7 +30,8 @@
     "Responsive layouts in Flutter for phones, tablets and web",
     "Flutter vs native Android development: when does each one win",
     "Common Flutter mistakes beginners make and how to avoid them",
-    "Dependency injection in Flutter with get_it explained"
+    "Dependency injection in Flutter with get_it explained",
+    "Flutter testing explained: unit, widget and integration tests"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -89,6 +90,7 @@
     "topic:Dependency injection in Flutter with get_it explained",
     "hn:51052680",
     "tool:tip-calculator",
-    "hn:51093851"
+    "hn:51093851",
+    "topic:Flutter testing explained: unit, widget and integration tests"
   ]
 }
