@@ -14,7 +14,8 @@
     "ascii-art",
     "color-palette-pro",
     "sleep-calculator",
-    "tip-calculator"
+    "tip-calculator",
+    "text-statistics"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -91,6 +92,7 @@
     "hn:51052680",
     "tool:tip-calculator",
     "hn:51093851",
-    "topic:Flutter testing explained: unit, widget and integration tests"
+    "topic:Flutter testing explained: unit, widget and integration tests",
+    "tool:text-statistics"
   ]
 }
