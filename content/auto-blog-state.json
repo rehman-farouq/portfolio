@@ -32,7 +32,8 @@
     "Flutter vs native Android development: when does each one win",
     "Common Flutter mistakes beginners make and how to avoid them",
     "Dependency injection in Flutter with get_it explained",
-    "Flutter testing explained: unit, widget and integration tests"
+    "Flutter testing explained: unit, widget and integration tests",
+    "Next.js App Router explained: layouts, loading states and server components"
   ],
   "usedSources": [
     "topic:How to structure a Flutter app with MVVM and Clean Architecture",
@@ -93,6 +94,7 @@
     "tool:tip-calculator",
     "hn:51093851",
     "topic:Flutter testing explained: unit, widget and integration tests",
-    "tool:text-statistics"
+    "tool:text-statistics",
+    "topic:Next.js App Router explained: layouts, loading states and server components"
   ]
 }
