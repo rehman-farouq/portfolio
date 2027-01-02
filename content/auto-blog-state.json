@@ -15,7 +15,8 @@
     "color-palette-pro",
     "sleep-calculator",
     "tip-calculator",
-    "text-statistics"
+    "text-statistics",
+    "url-shortener"
   ],
   "usedTopics": [
     "How to structure a Flutter app with MVVM and Clean Architecture",
@@ -99,6 +100,7 @@
     "topic:Next.js App Router explained: layouts, loading states and server components",
     "hn:51134890",
     "topic:Server Actions in Next.js: when to use them and when not to",
-    "hn:51148557"
+    "hn:51148557",
+    "tool:url-shortener"
   ]
 }
